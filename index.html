@@ -58,8 +58,9 @@
       <table border="2" bordercolor="#6666CC" cellpadding="4" cellspacing="0" width="100%" bgcolor="#000033">
         <tr><td bgcolor="#FFCC00" align="center"><font face="Arial" size="2" color="#000000"><b>What's New?</b></font></td></tr>
         <tr><td><font face="Verdana, Arial" size="1">
+          <img src="images/new.gif" width="32" height="14" alt="New!"> 3 Extra Projects Added<br><br>
           <img src="images/new.gif" width="32" height="14" alt="New!"> Project 5 Preview Site Added<br><br>
-          <img src="images/new.gif" width="32" height="14" alt="New!"> Project 5 Added (In Progress)<br><br>
+          <img src="images/bullet.gif" width="15" height="15" alt="*" align="absmiddle"> Project 5 Added (In Progress)<br><br>
           <img src="images/bullet.gif" width="15" height="15" alt="*" align="absmiddle"> Project 4 Complete<br><br>
           <img src="images/bullet.gif" width="15" height="15" alt="*" align="absmiddle"> Project 4 Added (In Progress)<br><br>
           <img src="images/bullet.gif" width="15" height="15" alt="*" align="absmiddle"> Project 3 Added<br><br>
@@ -194,11 +195,43 @@
               </td>
               <td width="50%" valign="top" align="left" bgcolor="#000044">
                 <div align="center"><img src="images/thumb_artifact5.gif" width="180" height="110" alt="Picture of the Native preview site"></div>
-                <div align="center"><font face="Arial" size="3" color="#FFCC00"><b>Artifact 5 (In Progress)</b></font>
-                <img src="images/new.gif" width="32" height="14" alt="New!"></div>
-                <font face="Times New Roman, Times" size="3">A cross-platform Jellyfin client that targets each platform's native language and UI library. <br><br><b>Reflection:</b> This week I focused on fixing weird and undefined errors like inconsistent video playback, video cursor moving issues, sudden drops and transcode errors, and collections errors. It took a very long time but the product has became significantly more stable. These crazy bugs and edge cases were found by users and I could have never personally discovered these no matter how intense my testing was. I am continuing with collecting user feedback on ui/ux design, and implementing changes a large percentage of users like.</font><br>
+                <div align="center"><font face="Arial" size="3" color="#FFCC00"><b>Artifact 5 (In Progress)</b></font></div>
+                <font face="Times New Roman, Times" size="3">A cross-platform Jellyfin client that targets each platform's native language and UI library. <br><br><b>Reflection:</b> This week I spent time on the final polish for the macOS and Windows versions. The macOS version needed much more work because of its cross-platform support with iOS. Most testing was done on Mac, so oversights on iOS were easily missed. I also got the app notarized, so users shouldn’t have to worry about Gatekeeper getting in the way on macOS. My long-term distribution for the Windows version will be a GitHub repository that just publishes Releases; for Linux I’ll stick with the Flatpak repo, and for Apple devices, the App Store of course. Earlier you asked about user feedback. Most of the feedback was directed towards styling. Users did not like blue buttons, or blue accents on certain buttons; they wanted a more monochromatic look with Liquid Glass buttons. Users did not like that I opted not to include Plex support (this will always be a hard no). Users did not like the distribution on Windows; they want an auto-updater, which I will finish later. The two most frequent requests were Plex support and a native tvOS client (which I will work on later). The most frequent dislike was the feature that showed whether you were transcoding or direct playing (this was removed).</font><br>
                 <font face="Arial" size="1" color="#99CCFF"><b>Made with:</b> C#, Swift, Rust, WinUI 3, SwiftUI, GTK</font><br><br>
-                <font face="Verdana, Arial" size="2"><b>[ <a href="https://alexalt9924.github.io/native-site/">Visit</a> | Source Code (not available) ]</b></font>
+                <font face="Verdana, Arial" size="2"><b>[ <a href="https://nativeplayer.cout.win">Visit</a> | Source Code (not available) ]</b></font>
+              </td>
+            </tr>
+
+            <!-- Extra projects -->
+            <tr>
+              <td colspan="2" bgcolor="#000066" align="center"><font face="Arial" size="4" color="#FFCC00"><b>Extra Projects</b></font></td>
+            </tr>
+            <tr>
+              <td width="50%" valign="top" align="left" bgcolor="#000044">
+                <div align="center"><img src="images/thumb_soon.gif" width="180" height="110" alt="Image coming soon"></div>
+                <div align="center"><font face="Arial" size="3" color="#FFCC00"><b>DCImpersonate</b></font>
+                <img src="images/new.gif" width="32" height="14" alt="New!"></div>
+                <font face="Times New Roman, Times" size="3">A GUI thread impersonation library, modified to use callbacks to avoid context switching. <br><br><b>Reflection:</b> This project was done with Claude Mythos 5.1, due to excessive guardrail refusals on our team plan. I came up with the implementation myself and did minor code review afterwards to make sure it wasn’t leaking references or racing.</font><br>
+                <font face="Arial" size="1" color="#99CCFF"><b>Made with:</b> C</font><br><br>
+                <font face="Verdana, Arial" size="2"><b>[ <a href="https://github.com/alexalt9924/DCImpersonate">Source Code</a> ]</b></font>
+              </td>
+              <td width="50%" valign="top" align="left" bgcolor="#000044">
+                <div align="center"><img src="images/thumb_soon.gif" width="180" height="110" alt="Image coming soon"></div>
+                <div align="center"><font face="Arial" size="3" color="#FFCC00"><b>EnclaveTOTP</b></font>
+                <img src="images/new.gif" width="32" height="14" alt="New!"></div>
+                <font face="Times New Roman, Times" size="3">Uses Microsoft's secure enclaves to protect the TOTP master key. <br><br><b>Reflection:</b> This project uses a secure enclave, which Claude could not test very well. I ran it locally on my machine and it worked on the first try. This is to limit info-stealing malware from taking the master key during a compromise, limiting the attack surface.</font><br>
+                <font face="Arial" size="1" color="#99CCFF"><b>Made with:</b> C++, C, PowerShell</font><br><br>
+                <font face="Verdana, Arial" size="2"><b>[ <a href="https://github.com/alexalt9924/EnclaveTOTP">Source Code</a> ]</b></font>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2" valign="top" align="left" bgcolor="#000044">
+                <div align="center"><img src="images/thumb_soon.gif" width="180" height="110" alt="Image coming soon"></div>
+                <div align="center"><font face="Arial" size="3" color="#FFCC00"><b>LessSecureDesktop</b></font>
+                <img src="images/new.gif" width="32" height="14" alt="New!"></div>
+                <font face="Times New Roman, Times" size="3">A user-mode emulation of Microsoft's UAC secure desktop. <br><br><b>Reflection:</b> Claude agreed to help without needing Mythos. This basically mimics UAC’s secure desktop by running a helper as SYSTEM which controls a heavily restricted desktop. The weaker process can call the helper through a named pipe to invoke a switch to the secure desktop, where it’s much more challenging to record the screen, keylog, or steal private information. This functions like KeePass’s implementation, but it goes a permission level higher and actively probes for attempts to switch to a fake desktop.</font><br>
+                <font face="Arial" size="1" color="#99CCFF"><b>Made with:</b> C++, Meson, PowerShell</font><br><br>
+                <font face="Verdana, Arial" size="2"><b>[ <a href="https://github.com/alexalt9924/LessSecureDesktop">Source Code</a> ]</b></font>
               </td>
             </tr>
 

@@ -6,3 +6,6 @@ __pycache__/
 
 # Local agent instructions
 CLAUDE.md
+
+# Demo video build files (demo/make-demo.sh)
+demo/out/
